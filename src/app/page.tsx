@@ -1,5 +1,7 @@
 import { Suspense } from "react";
 import Products from "./_components/product/products";
+import ProductList from "./_components/product/product-list";
+import { SkeletonData } from "./configs/mock-data";
 
 type Props = {
   searchParams: { [key: string]: string };
@@ -7,6 +9,7 @@ type Props = {
 
 export const revalidate = 0;
 
+const mockData = SkeletonData.products;
 export default async function Home({ searchParams }: Props) {
   const getSearchParams = await searchParams;
   const category = getSearchParams?.category || '';
@@ -14,7 +17,7 @@ export default async function Home({ searchParams }: Props) {
   const colorId = getSearchParams?.colorId || '';
   console.log(category);
   return (
-    <Suspense  key={JSON.stringify(getSearchParams)} fallback={<p className="text-secondary mx-auto my-auto">در حال دریافت اطلاعات...</p>}>
+    <Suspense  key={JSON.stringify(getSearchParams)} fallback={<ProductList isSkeleton={true} products={mockData}/>}>
       <Products category={category} type={type} colorId={colorId}/>
     </Suspense>
   );

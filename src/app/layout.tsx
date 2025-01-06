@@ -52,6 +52,7 @@ export default function RootLayout({
             {children}
           </div>
         </div>
+        <div className="animate-pulse"></div>
       </body>
     </html>
   );

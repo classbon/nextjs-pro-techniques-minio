@@ -29,8 +29,9 @@ export function ProductCard({product}: {product: Product}) {
 
                     </h3>
                     <div className="flex items-center gap-3 mt-4">
-                        <button className="bg-dark text-sm hover:bg-black transition-all  cursor-pointer rounded-3xl text-white  flex-1  py-2.5">
-                            افزودن به سبد خرید
+                        <button className="target bg-dark flex items-center justify-center gap-2 text-sm hover:bg-black transition-all  cursor-pointer rounded-3xl text-white  flex-1  py-2.5">
+                           <span> افزودن به سبد خرید</span>
+                            <span>+</span>
                         </button>
                         <div className="w-10 h-10 bg-secondary/15  text-black/70 hover:bg-secondary/25 cursor-pointer flex items-center justify-center rounded-full" >
                             <svg width="16" height="16" stroke="currentColor" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
