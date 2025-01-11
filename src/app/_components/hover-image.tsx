@@ -18,6 +18,7 @@ export default function HoverImage({src, hoverSrc, alt}: Props) {
       alt={alt}
       width={306}
       height={306}
+      
       className="absolute rounded-2xl inset-0 object-cover opacity-100 group-hover:opacity-0 transition-opacity duration-350"
     />
 
