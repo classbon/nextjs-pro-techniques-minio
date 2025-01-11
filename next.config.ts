@@ -10,6 +10,10 @@ const nextConfig: NextConfig = {
         protocol: "https",
         hostname: "course-assets.s3.ir-tbz-sh1.arvanstorage.ir"
       },
+      {
+        protocol: 'https',
+        hostname: "temp-folder.s3.ir-tbz-sh1.arvanstorage.ir"
+      }
     ]
   },
 };

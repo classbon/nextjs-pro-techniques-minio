@@ -4,6 +4,8 @@ import "./globals.css";
 import Header from "./_components/header/header";
 import Sidebar from "./_components/sidebar/sidebar";
 import BreadCrumb from "./_components/header/breadcrumb";
+import Image from "next/image";
+import Hero from '../../public/images/hero.jpg';
 
 export const experimental_ppr = true;
 
@@ -44,6 +46,10 @@ export default function RootLayout({
       >
         <div className="max-w-[1328px] mx-auto mb-20">
           <Header />
+          <div className="mt-5 ">
+              {/* <Image placeholder="blur" src="https://temp-folder.s3.ir-tbz-sh1.arvanstorage.ir/hero.jpg" width={1330} height={407} className="rounded-lg" alt=""/> */}
+              <Image  src="https://temp-folder.s3.ir-tbz-sh1.arvanstorage.ir/hero.jpg" width={1330} height={407} className="rounded-lg" alt=""/>
+            </div>
           <BreadCrumb />
           <div className="grid grid-cols-[340px_1fr] mt-10 relative">
             <div className="">
