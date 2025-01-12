@@ -8,7 +8,7 @@ export interface Product {
     type: number;
     category: number;
     colors: ProductColorSummaryDto[];
-    base64: string;
+    blurHash: string;
 }
 
 export interface ProductColorSummaryDto {
