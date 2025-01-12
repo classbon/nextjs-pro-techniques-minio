@@ -8,7 +8,7 @@ export function ProductCard({product}: {product: Product}) {
                         product.discountPercent !== 0 && (<span dir="ltr" className="absolute top-3 right-3 z-50 flex  bg-danger rounded-[4px] text-light px-1 text-xs">- {product.discountPercent}%</span>)
                     }
 
-                    <HoverImage src={product.imageUrl} hoverSrc={product.hoverImageUrl} alt={product.name} />
+                    <HoverImage src={product.imageUrl} blurUrl={product.base64} hoverSrc={product.hoverImageUrl} alt={product.name} />
                     <div className="mt-6 mb-4 flex items-center gap-3">
                         {
                             product.colors.map((colorItem: ProductColorSummaryDto) => <span key={`product-color-item-${colorItem.id}`} className={`block w-2.5 h-2.5 rounded-full`} style={{ backgroundColor: colorItem.hex }}></span>)

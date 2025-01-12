@@ -7,8 +7,9 @@ type Props = {
     src: string;
     hoverSrc: string;
     alt: string;
+    blurUrl: string;
 }
-export default function HoverImage({src, hoverSrc, alt}: Props) {
+export default function HoverImage({src, hoverSrc, alt, blurUrl}: Props) {
   // State to manage the current image source
   return (
     <div className="relative w-[306px] h-[306px] overflow-hidden group">
@@ -18,6 +19,8 @@ export default function HoverImage({src, hoverSrc, alt}: Props) {
       alt={alt}
       width={306}
       height={306}
+      placeholder='blur'
+      blurDataURL={blurUrl}
       className="absolute rounded-2xl inset-0 object-cover opacity-100 group-hover:opacity-0 transition-opacity duration-350"
     />
 

@@ -59,6 +59,7 @@ export class SkeletonData {
             "discountPercent": 0,
             "imageUrl": 'data:,',
             "hoverImageUrl": 'data:,',
+            "base64": ' ',
             "type": 1,
             "category": 1,
             "colors": [
