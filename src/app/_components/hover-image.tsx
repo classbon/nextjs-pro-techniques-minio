@@ -2,6 +2,7 @@
 'use client';
 
 import Image from 'next/image';
+import ImageLoader from '../core/image-loader';
 
 type Props = {
     src: string;
@@ -18,7 +19,7 @@ export default function HoverImage({src, hoverSrc, alt}: Props) {
       alt={alt}
       width={306}
       height={306}
-      unoptimized
+      loader={ImageLoader}
       className="absolute rounded-2xl inset-0 object-cover opacity-100 group-hover:opacity-0 transition-opacity duration-350"
     />
 
@@ -28,7 +29,7 @@ export default function HoverImage({src, hoverSrc, alt}: Props) {
       alt="Hover Image"
       width={306}
       height={306}
-      unoptimized
+      loader={ImageLoader}
       className="absolute inset-0 rounded-2xl object-cover opacity-0 group-hover:opacity-100 transition-opacity duration-350"
     />
   </div>

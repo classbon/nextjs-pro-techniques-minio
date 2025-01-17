@@ -1,3 +1,4 @@
+import SvgLoader from "@/app/core/svg-loader";
 import Image from "next/image";
 import Link from "next/link";
 import { FC } from "react";
@@ -29,7 +30,7 @@ const Header: FC = () => {
 
             <header className="container z-50    top-0">
                 <div className="shadow-lg bg-light  flex justify-between items-center px-5 py-3 rounded-4xl mt-1">
-                <Image src="/images/logo.svg" width={190} height={50} alt="" />
+                <Image src="statics/logo.svg" width={190} height={50} alt="" loader={SvgLoader} />
                    
                     <nav>
                         <ul className="flex items-center gap-10 *:hover:text-primary">

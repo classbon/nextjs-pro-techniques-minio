@@ -5,7 +5,7 @@ import Header from "./_components/header/header";
 import Sidebar from "./_components/sidebar/sidebar";
 import BreadCrumb from "./_components/header/breadcrumb";
 import Image from "next/image";
-import ImageLoader from "./core/image-loader";
+import ImageLoader from "./core/svg-loader";
 
 export const experimental_ppr = true;
 
