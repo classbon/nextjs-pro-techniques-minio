@@ -30,6 +30,7 @@ export default function HoverImage({src, hoverSrc, alt}: Props) {
       width={306}
       height={306}
       loader={ImageLoader}
+      sizes=''
       className="absolute inset-0 rounded-2xl object-cover opacity-0 group-hover:opacity-100 transition-opacity duration-350"
     />
   </div>

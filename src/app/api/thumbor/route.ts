@@ -13,7 +13,7 @@ export async function GET(request: NextRequest) {
     }
 
     const singedUrl = generateThumborUrl(imagePath, width, height);
-
+    console.log(singedUrl);
     const imageResponse = await fetch(singedUrl);
 
     if(!imageResponse.ok) {

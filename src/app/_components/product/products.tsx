@@ -4,7 +4,7 @@ import ProductList from "./product-list";
 
 async function getProducts(category: string, type: string, colorId: string): Promise<Product[]> {
     console.log(type);
-    const res = await fetch(`${API_URL}/product/storage-sieve?withDelay=3${category ? '&category=' + category : ''}${type ? '&type=' + type : ''}${colorId ? '&colorId=' + colorId : ''}`, { cache: 'no-store' });
+    const res = await fetch(`${API_URL}/product/thumbor-sieve?withDelay=3${category ? '&category=' + category : ''}${type ? '&type=' + type : ''}${colorId ? '&colorId=' + colorId : ''}`, { cache: 'no-store' });
     return res.json();
 }
 
